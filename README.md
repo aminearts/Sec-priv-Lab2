@@ -66,7 +66,7 @@ Running it creates the key files (`.pem`), `medical_report.txt` and `medical_pac
 - The prototype is not ready for a real hospital. It has no certificates (PKI) to prove whose public key it is, no protection against replaying an old package, no access control or logging, and private keys are stored as plain files.
 
 ## Authors
-| Column 1 | Column 2 |
+| family name | first name |
 |---|---|
 |BOUKELKOUL| Mohamed Amine|
 |SBAI| Hacen|
